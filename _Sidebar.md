@@ -1,4 +1,5 @@
-<h1>Sidebar</h1>
+<h1>메뉴</h1>
+
 <div>
   <ul>
     <li>
@@ -13,4 +14,8 @@
   <summary>
     summary
   </summary>
+  <ul>
+    <li>메뉴 1</li>
+    <li>메뉴 2</li>
+  </ul>
 </details>
