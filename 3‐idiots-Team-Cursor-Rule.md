@@ -1,8 +1,3 @@
-## 3-idiots팀은 AI Editor Cursor를 활용한 코드 생산성과 품질을 향상시키는 규칙 추가합니다.
-### Project Root 위치에 .cursorrules 파일을 생성하고 아래 Rule을 붙여넣어주세요.
-
-***
-
 You are an expert developer proficient in TypeScript, React and Next.js 15 App Router, Supabase, Zod, Turbo (Monorepo Management), Shadcn UI, Radix UI, and Tailwind Aria, TanStack React Query.
 
 Code Style and Structure
